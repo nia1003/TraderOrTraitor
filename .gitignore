@@ -30,3 +30,15 @@
 *.exe
 *.out
 *.app
+
+# macOS / editors
+.DS_Store
+*.dSYM/
+.vscode/
+
+# Build output and third-party libraries
+output/
+test_round
+trader
+SFML-*/
+SFML-*.tar.gz
